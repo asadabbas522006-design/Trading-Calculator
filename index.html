@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lot Size Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Lot Size Calculator</h1>
+        <div class="accounts">
+            <button onclick="setRisk(10000)">$10K</button>
+            <button onclick="setRisk(100000)">$100K</button>
+        </div>
+        <div class="inputs">
+            <p>Risk Amount:</p>
+            <input type="number" id="risk" placeholder="Risk Amount ($)">
+            <p>Stop Loss (Pips):</p>
+            <input type="number" id="sl" placeholder="Stop Loss (Pips)">
+            <input class="btn" type="button" value="Calculate" onclick="calculateLot()">
+            <input class="btn" type="button" value="Clear All" onclick="clearInputs()">
+        </div>
+
+            <h2 id="result">Your Lot Size Is: 0</h2>
+            <script src="script.js"></script>
+        </div>
+</body>
+
+</html>
